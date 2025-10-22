@@ -1,0 +1,10 @@
+{ "option_id": "O001", "spec_id": "S001", "value": "紅色", "updated_at": "2025-10-18T12:10:00Z", "deleted_at": null }
+{ "option_id": "O002", "spec_id": "S001", "value": "藍色", "updated_at": "2025-10-18T12:11:00Z", "deleted_at": null }
+{ "option_id": "O003", "spec_id": "S002", "value": "M", "updated_at": "2025-10-18T12:12:00Z", "deleted_at": null }
+{ "option_id": "O004", "spec_id": "S002", "value": "L", "updated_at": "2025-10-18T12:13:00Z", "deleted_at": null }
+{ "option_id": "O005", "spec_id": "S003", "value": "棉", "updated_at": "2025-10-18T12:14:00Z", "deleted_at": null }
+{ "option_id": "O006", "spec_id": "S003", "value": "麻", "updated_at": "2025-10-18T12:15:00Z", "deleted_at": null }
+{ "option_id": "O007", "spec_id": "S004", "value": "黑色", "updated_at": "2025-10-18T12:16:00Z", "deleted_at": null }
+{ "option_id": "O008", "spec_id": "S005", "value": "32GB", "updated_at": "2025-10-18T12:17:00Z", "deleted_at": null }
+{ "option_id": "O009", "spec_id": "S005", "value": "64GB", "updated_at": "2025-10-18T12:18:00Z", "deleted_at": null }
+{ "option_id": "O010", "spec_id": "S006", "value": "白色", "updated_at": "2025-10-18T12:19:00Z", "deleted_at": null }

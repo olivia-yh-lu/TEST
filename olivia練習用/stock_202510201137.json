@@ -1,0 +1,12 @@
+[
+  { "sku_id":"SKU001","location_id":"STORE001","available_qty":12,"updated_at":"2025-10-18T13:00:00Z","source_ts":"2025-10-18T12:59:30Z" },
+  { "sku_id":"SKU002","location_id":"STORE001","available_qty":7,"updated_at":"2025-10-18T13:01:00Z","source_ts":"2025-10-18T13:00:30Z" },
+  { "sku_id":"SKU003","location_id":"STORE002","available_qty":5,"updated_at":"2025-10-18T13:02:00Z","source_ts":"2025-10-18T13:01:30Z" },
+  { "sku_id":"SKU004","location_id":"STORE002","available_qty":3,"updated_at":"2025-10-18T13:03:00Z","source_ts":"2025-10-18T13:02:30Z" },
+  { "sku_id":"SKU005","location_id":"STORE003","available_qty":8,"updated_at":"2025-10-18T13:04:00Z","source_ts":"2025-10-18T13:03:30Z" },
+  { "sku_id":"SKU006","location_id":"STORE001","available_qty":6,"updated_at":"2025-10-18T13:05:00Z","source_ts":"2025-10-18T13:04:30Z" },
+  { "sku_id":"SKU007","location_id":"STORE002","available_qty":4,"updated_at":"2025-10-18T13:06:00Z","source_ts":"2025-10-18T13:05:30Z" },
+  { "sku_id":"SKU008","location_id":"STORE003","available_qty":9,"updated_at":"2025-10-18T13:07:00Z","source_ts":"2025-10-18T13:06:30Z" },
+  { "sku_id":"SKU009","location_id":"STORE001","available_qty":10,"updated_at":"2025-10-18T13:08:00Z","source_ts":"2025-10-18T13:07:30Z" },
+  { "sku_id":"SKU010","location_id":"STORE002","available_qty":2,"updated_at":"2025-10-18T13:09:00Z","source_ts":"2025-10-18T13:08:30Z" }
+]
